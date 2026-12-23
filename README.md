@@ -2,6 +2,8 @@
 
 # NotchPeek
 
+> **Retired (December 2026).** macOS 27 has its own arrows by the notch for reaching hidden menu bar icons, so NotchPeek is no longer maintained. [0.3.5](https://github.com/morehavoc/notchpeek/releases/tag/v0.3.5) is the last version; it still works, but it won't get further updates or fixes.
+
 See the menu bar icons hiding behind your MacBook's notch.
 
 Hover the notch, or press **⌃⌥Space**. A small black strip drops out of the notch with only the icons macOS couldn't fit. Click one and its real menu opens. Esc, a click elsewhere, or moving away closes it.
