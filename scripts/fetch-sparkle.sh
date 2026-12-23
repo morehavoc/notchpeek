@@ -2,9 +2,9 @@
 # Puts Sparkle.xcframework in vendor/ and the Sparkle tools (generate_appcast, sign_update) in vendor/sparkle-tools/.
 set -euo pipefail
 cd "${0:A:h}/.."
-V=2.10.0
-SPM_SHA=17e28312b8e18ab7cdbbe09a6fb28cc55a5479ec6c371dbc07cdecd2a14fd959
-TOOLS_SHA=c2bf58aa8387266ac179357b1415d6f2635f044da8be41042af32425dae6da0c
+V=2.11.1
+SPM_SHA=a2117a9371eae8058cee212525e16c0613b553ab068e66e70642e3b0a3ef9628
+TOOLS_SHA=d1ab0b72bb04127d1bc3c530a65521a69399149c772d18937e4b5a18a73ade98
 mkdir -p vendor
 if [ ! -d vendor/Sparkle.xcframework ]; then
   curl -fsSL --max-time 300 -o vendor/spm.zip "https://github.com/sparkle-project/Sparkle/releases/download/$V/Sparkle-for-Swift-Package-Manager.zip"
